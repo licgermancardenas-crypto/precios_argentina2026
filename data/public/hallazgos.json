@@ -1,9 +1,9 @@
 {
-  "generado_utc": "2026-11-28T17:35:11+00:00",
+  "generado_utc": "2026-11-29T17:39:41+00:00",
   "dispersion": {
-    "fecha": "2026-11-28",
+    "fecha": "2026-11-29",
     "n_productos": 39,
-    "dispersion_media_pct": 8.0,
+    "dispersion_media_pct": 8.1,
     "dispersion_maxima_pct": 53.9,
     "top": [
       {
@@ -70,6 +70,15 @@
         "mas_cara": "coto"
       },
       {
+        "producto": "Harina 000 1 Kg Morixe",
+        "categoria": "almacen",
+        "precio_min": 1000.0,
+        "precio_max": 1110.0,
+        "dispersion_pct": 11.0,
+        "mas_barata": "jumbo",
+        "mas_cara": "coto"
+      },
+      {
         "producto": "Azúcar Molida 1 Kg Ledesma",
         "categoria": "almacen",
         "precio_min": 1635.0,
@@ -112,15 +121,6 @@
         "precio_max": 4650.0,
         "dispersion_pct": 8.8,
         "mas_barata": "coto",
-        "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Harina 000 1 Kg Morixe",
-        "categoria": "almacen",
-        "precio_min": 1109.0,
-        "precio_max": 1200.0,
-        "dispersion_pct": 8.2,
-        "mas_barata": "carrefour",
         "mas_cara": "jumbo"
       },
       {
