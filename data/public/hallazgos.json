@@ -1,7 +1,7 @@
 {
-  "generado_utc": "2026-12-03T11:14:33+00:00",
+  "generado_utc": "2026-12-04T17:58:01+00:00",
   "dispersion": {
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "n_productos": 39,
     "dispersion_media_pct": 7.8,
     "dispersion_maxima_pct": 39.7,
@@ -88,7 +88,7 @@
         "mas_cara": "dia"
       },
       {
-        "producto": "Harina 000 1 Kg Morixe",
+        "producto": "Harina 000 Morixe 1 Kg",
         "categoria": "almacen",
         "precio_min": 1000.0,
         "precio_max": 1110.0,
