@@ -1,7 +1,7 @@
 {
-  "generado_utc": "2026-12-04T17:58:01+00:00",
+  "generado_utc": "2026-12-05T18:00:17+00:00",
   "dispersion": {
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-05",
     "n_productos": 39,
     "dispersion_media_pct": 7.8,
     "dispersion_maxima_pct": 39.7,
@@ -25,13 +25,13 @@
         "mas_cara": "coto"
       },
       {
-        "producto": "Polenta Presto Pronta 490gr",
+        "producto": "Sal Fina Celusal 500 Gr",
         "categoria": "almacen",
-        "precio_min": 1590.0,
-        "precio_max": 1900.0,
-        "dispersion_pct": 19.5,
-        "mas_barata": "dia",
-        "mas_cara": "jumbo"
+        "precio_min": 1500.0,
+        "precio_max": 1800.0,
+        "dispersion_pct": 20.0,
+        "mas_barata": "jumbo",
+        "mas_cara": "carrefour"
       },
       {
         "producto": "Rollo de Cocina Doble Hoja x 3 Un Elite",
@@ -63,7 +63,7 @@
       {
         "producto": "Papel Higiénico Ultra Suave Doble Hoja 30 Mts x 4 Un Elite",
         "categoria": "limpieza",
-        "precio_min": 4850.0,
+        "precio_min": 4851.0,
         "precio_max": 5617.99,
         "dispersion_pct": 15.8,
         "mas_barata": "dia",
@@ -77,15 +77,6 @@
         "dispersion_pct": 13.2,
         "mas_barata": "jumbo",
         "mas_cara": "coto"
-      },
-      {
-        "producto": "Galletitas Sabor Original 96 Grs Traviata",
-        "categoria": "panificados",
-        "precio_min": 1029.0,
-        "precio_max": 1160.0,
-        "dispersion_pct": 12.7,
-        "mas_barata": "carrefour",
-        "mas_cara": "dia"
       },
       {
         "producto": "Harina 000 Morixe 1 Kg",
@@ -106,21 +97,21 @@
         "mas_cara": "jumbo"
       },
       {
-        "producto": "Arroz Largo Fino Molinos Ala 1 Kg",
-        "categoria": "almacen",
-        "precio_min": 2500.0,
-        "precio_max": 2750.0,
-        "dispersion_pct": 10.0,
-        "mas_barata": "coto",
-        "mas_cara": "jumbo"
-      },
-      {
         "producto": "Jabon En Polvo Ala Matic Dual Con Bicarbonato",
         "categoria": "limpieza",
         "precio_min": 3319.0,
         "precio_max": 3650.0,
         "dispersion_pct": 10.0,
         "mas_barata": "carrefour",
+        "mas_cara": "jumbo"
+      },
+      {
+        "producto": "Arroz Largo Fino Molinos Ala 1 Kg",
+        "categoria": "almacen",
+        "precio_min": 2500.0,
+        "precio_max": 2750.0,
+        "dispersion_pct": 10.0,
+        "mas_barata": "coto",
         "mas_cara": "jumbo"
       },
       {
@@ -139,6 +130,15 @@
         "precio_max": 4650.0,
         "dispersion_pct": 8.8,
         "mas_barata": "coto",
+        "mas_cara": "jumbo"
+      },
+      {
+        "producto": "Pan de Molde Blanco Familiar 400 Grs Bimbo",
+        "categoria": "panificados",
+        "precio_min": 6020.0,
+        "precio_max": 6500.0,
+        "dispersion_pct": 8.0,
+        "mas_barata": "carrefour",
         "mas_cara": "jumbo"
       }
     ]
