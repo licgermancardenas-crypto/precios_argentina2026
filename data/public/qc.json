@@ -1,6 +1,6 @@
 {
-  "generado_utc": "2026-12-05T18:00:17+00:00",
-  "fecha": "2026-12-05",
+  "generado_utc": "2026-12-06T17:53:41+00:00",
+  "fecha": "2026-12-06",
   "esperado_por_cadena": 45,
   "cadenas": {
     "coto": {
@@ -9,8 +9,8 @@
       "estado": "ok"
     },
     "dia": {
-      "productos": 44,
-      "cobertura_pct": 97.8,
+      "productos": 43,
+      "cobertura_pct": 95.6,
       "estado": "ok"
     },
     "carrefour": {
