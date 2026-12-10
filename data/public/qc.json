@@ -1,17 +1,17 @@
 {
-  "generado_utc": "2026-12-08T21:23:09+00:00",
-  "fecha": "2026-12-08",
+  "generado_utc": "2026-12-10T00:07:03+00:00",
+  "fecha": "2026-12-10",
   "esperado_por_cadena": 45,
   "cadenas": {
     "coto": {
-      "productos": 45,
-      "cobertura_pct": 100.0,
-      "estado": "ok"
+      "productos": 0,
+      "cobertura_pct": 0.0,
+      "estado": "critical"
     },
     "dia": {
-      "productos": 44,
-      "cobertura_pct": 97.8,
-      "estado": "ok"
+      "productos": 0,
+      "cobertura_pct": 0.0,
+      "estado": "critical"
     },
     "carrefour": {
       "productos": 44,
@@ -24,6 +24,9 @@
       "estado": "ok"
     }
   },
-  "estado_global": "ok",
-  "alertas": []
+  "estado_global": "critical",
+  "alertas": [
+    "coto: NO relevó ningún producto",
+    "dia: NO relevó ningún producto"
+  ]
 }
