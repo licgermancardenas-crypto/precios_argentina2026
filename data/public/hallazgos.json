@@ -1,9 +1,9 @@
 {
-  "generado_utc": "2026-12-11T02:35:37+00:00",
+  "generado_utc": "2026-12-12T02:26:14+00:00",
   "dispersion": {
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "n_productos": 39,
-    "dispersion_media_pct": 8.5,
+    "dispersion_media_pct": 8.8,
     "dispersion_maxima_pct": 43.3,
     "top": [
       {
@@ -34,13 +34,13 @@
         "mas_cara": "coto"
       },
       {
-        "producto": "Aceite De Girasol1.5 L Natura",
-        "categoria": "almacen",
-        "precio_min": 5890.0,
-        "precio_max": 7464.0,
-        "dispersion_pct": 26.7,
+        "producto": "Leche Uat Serenisima 3 - 1 Lt",
+        "categoria": "lacteos",
+        "precio_min": 2269.0,
+        "precio_max": 3031.0,
+        "dispersion_pct": 33.6,
         "mas_barata": "carrefour",
-        "mas_cara": "coto"
+        "mas_cara": "jumbo"
       },
       {
         "producto": "Rollo de Cocina Doble Hoja x 3 Un Elite",
@@ -61,21 +61,21 @@
         "mas_cara": "jumbo"
       },
       {
+        "producto": "Galletitas Sabor Original 96 Grs Traviata",
+        "categoria": "panificados",
+        "precio_min": 1029.0,
+        "precio_max": 1200.0,
+        "dispersion_pct": 16.6,
+        "mas_barata": "carrefour",
+        "mas_cara": "jumbo"
+      },
+      {
         "producto": "Papel Higiénico Ultra Suave Doble Hoja 30 Mts x 4 Un Elite",
         "categoria": "limpieza",
         "precio_min": 4851.0,
         "precio_max": 5617.99,
         "dispersion_pct": 15.8,
         "mas_barata": "dia",
-        "mas_cara": "coto"
-      },
-      {
-        "producto": "Mermelada Light Arcor Durazno 390gr",
-        "categoria": "almacen",
-        "precio_min": 3450.0,
-        "precio_max": 3905.0,
-        "dispersion_pct": 13.2,
-        "mas_barata": "jumbo",
         "mas_cara": "coto"
       },
       {
@@ -133,11 +133,11 @@
         "mas_cara": "jumbo"
       },
       {
-        "producto": "Polenta Presto Pronta 490gr",
+        "producto": "Mermelada Light Arcor Durazno 390gr",
         "categoria": "almacen",
-        "precio_min": 1769.0,
-        "precio_max": 1900.0,
-        "dispersion_pct": 7.4,
+        "precio_min": 3900.0,
+        "precio_max": 4200.0,
+        "dispersion_pct": 7.7,
         "mas_barata": "carrefour",
         "mas_cara": "jumbo"
       }
