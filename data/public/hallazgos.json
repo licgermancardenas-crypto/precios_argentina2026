@@ -1,9 +1,9 @@
 {
-  "generado_utc": "2026-12-12T02:26:14+00:00",
+  "generado_utc": "2026-12-13T01:09:26+00:00",
   "dispersion": {
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-13",
     "n_productos": 39,
-    "dispersion_media_pct": 8.8,
+    "dispersion_media_pct": 7.9,
     "dispersion_maxima_pct": 43.3,
     "top": [
       {
@@ -32,15 +32,6 @@
         "dispersion_pct": 34.4,
         "mas_barata": "jumbo",
         "mas_cara": "coto"
-      },
-      {
-        "producto": "Leche Uat Serenisima 3 - 1 Lt",
-        "categoria": "lacteos",
-        "precio_min": 2269.0,
-        "precio_max": 3031.0,
-        "dispersion_pct": 33.6,
-        "mas_barata": "carrefour",
-        "mas_cara": "jumbo"
       },
       {
         "producto": "Rollo de Cocina Doble Hoja x 3 Un Elite",
@@ -138,6 +129,15 @@
         "precio_min": 3900.0,
         "precio_max": 4200.0,
         "dispersion_pct": 7.7,
+        "mas_barata": "carrefour",
+        "mas_cara": "jumbo"
+      },
+      {
+        "producto": "Polenta Presto Pronta 490gr",
+        "categoria": "almacen",
+        "precio_min": 1769.0,
+        "precio_max": 1900.0,
+        "dispersion_pct": 7.4,
         "mas_barata": "carrefour",
         "mas_cara": "jumbo"
       }
