@@ -1,9 +1,9 @@
 {
-  "generado_utc": "2026-12-13T01:09:26+00:00",
+  "generado_utc": "2026-12-14T00:49:15+00:00",
   "dispersion": {
-    "fecha": "2026-12-13",
+    "fecha": "2026-12-14",
     "n_productos": 39,
-    "dispersion_media_pct": 7.9,
+    "dispersion_media_pct": 8.5,
     "dispersion_maxima_pct": 43.3,
     "top": [
       {
@@ -32,6 +32,15 @@
         "dispersion_pct": 34.4,
         "mas_barata": "jumbo",
         "mas_cara": "coto"
+      },
+      {
+        "producto": "Jabón de Tocador Original 90 Grs x 3 Un Dove",
+        "categoria": "limpieza",
+        "precio_min": 7655.0,
+        "precio_max": 9511.49,
+        "dispersion_pct": 24.3,
+        "mas_barata": "carrefour",
+        "mas_cara": "jumbo"
       },
       {
         "producto": "Rollo de Cocina Doble Hoja x 3 Un Elite",
@@ -70,15 +79,6 @@
         "mas_cara": "coto"
       },
       {
-        "producto": "Jabon En Polvo Ala Matic Dual Con Bicarbonato",
-        "categoria": "limpieza",
-        "precio_min": 3550.0,
-        "precio_max": 3950.0,
-        "dispersion_pct": 11.3,
-        "mas_barata": "dia",
-        "mas_cara": "jumbo"
-      },
-      {
         "producto": "Harina 000 Morixe 1 Kg",
         "categoria": "almacen",
         "precio_min": 1000.0,
@@ -106,6 +106,15 @@
         "mas_cara": "jumbo"
       },
       {
+        "producto": "Jabon En Polvo Ala Matic Dual Con Bicarbonato",
+        "categoria": "limpieza",
+        "precio_min": 3300.0,
+        "precio_max": 3600.0,
+        "dispersion_pct": 9.1,
+        "mas_barata": "jumbo",
+        "mas_cara": "carrefour"
+      },
+      {
         "producto": "Shampoo Ceramidas 190 Ml Sedal",
         "categoria": "limpieza",
         "precio_min": 4273.99,
@@ -129,15 +138,6 @@
         "precio_min": 3900.0,
         "precio_max": 4200.0,
         "dispersion_pct": 7.7,
-        "mas_barata": "carrefour",
-        "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Polenta Presto Pronta 490gr",
-        "categoria": "almacen",
-        "precio_min": 1769.0,
-        "precio_max": 1900.0,
-        "dispersion_pct": 7.4,
         "mas_barata": "carrefour",
         "mas_cara": "jumbo"
       }
