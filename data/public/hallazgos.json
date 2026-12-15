@@ -1,9 +1,9 @@
 {
-  "generado_utc": "2026-12-14T00:49:15+00:00",
+  "generado_utc": "2026-12-15T06:29:14+00:00",
   "dispersion": {
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-15",
     "n_productos": 39,
-    "dispersion_media_pct": 8.5,
+    "dispersion_media_pct": 9.2,
     "dispersion_maxima_pct": 43.3,
     "top": [
       {
@@ -70,6 +70,15 @@
         "mas_cara": "jumbo"
       },
       {
+        "producto": "Polenta Presto Pronta 490gr",
+        "categoria": "almacen",
+        "precio_min": 1769.0,
+        "precio_max": 2050.0,
+        "dispersion_pct": 15.9,
+        "mas_barata": "carrefour",
+        "mas_cara": "jumbo"
+      },
+      {
         "producto": "Papel Higiénico Ultra Suave Doble Hoja 30 Mts x 4 Un Elite",
         "categoria": "limpieza",
         "precio_min": 4851.0,
@@ -129,15 +138,6 @@
         "precio_min": 6020.0,
         "precio_max": 6500.0,
         "dispersion_pct": 8.0,
-        "mas_barata": "carrefour",
-        "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Mermelada Light Arcor Durazno 390gr",
-        "categoria": "almacen",
-        "precio_min": 3900.0,
-        "precio_max": 4200.0,
-        "dispersion_pct": 7.7,
         "mas_barata": "carrefour",
         "mas_cara": "jumbo"
       }
