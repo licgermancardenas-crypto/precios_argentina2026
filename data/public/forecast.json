@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-16T04:22:19+00:00",
+  "generado_utc": "2026-12-16T19:21:14+00:00",
   "serie": "indice_canasta_total",
   "dias_historia": 148,
   "dias_necesarios": 30,
@@ -644,86 +644,86 @@
     {
       "fecha": "2026-12-17",
       "yhat": 107.46,
-      "yhat_lower": 106.72,
-      "yhat_upper": 108.22
+      "yhat_lower": 106.71,
+      "yhat_upper": 108.21
     },
     {
       "fecha": "2026-12-18",
       "yhat": 107.43,
-      "yhat_lower": 106.71,
+      "yhat_lower": 106.64,
       "yhat_upper": 108.15
     },
     {
       "fecha": "2026-12-19",
       "yhat": 107.38,
-      "yhat_lower": 106.72,
-      "yhat_upper": 108.22
+      "yhat_lower": 106.68,
+      "yhat_upper": 108.18
     },
     {
       "fecha": "2026-12-20",
       "yhat": 107.37,
-      "yhat_lower": 106.52,
-      "yhat_upper": 108.12
+      "yhat_lower": 106.6,
+      "yhat_upper": 108.18
     },
     {
       "fecha": "2026-12-21",
       "yhat": 107.39,
-      "yhat_lower": 106.63,
+      "yhat_lower": 106.6,
       "yhat_upper": 108.13
     },
     {
       "fecha": "2026-12-22",
       "yhat": 108.13,
-      "yhat_lower": 107.37,
-      "yhat_upper": 108.94
+      "yhat_lower": 107.35,
+      "yhat_upper": 108.91
     },
     {
       "fecha": "2026-12-23",
       "yhat": 108.15,
-      "yhat_lower": 107.35,
-      "yhat_upper": 108.98
+      "yhat_lower": 107.38,
+      "yhat_upper": 109.03
     },
     {
       "fecha": "2026-12-24",
       "yhat": 107.63,
-      "yhat_lower": 106.89,
-      "yhat_upper": 108.38
+      "yhat_lower": 106.85,
+      "yhat_upper": 108.42
     },
     {
       "fecha": "2026-12-25",
       "yhat": 107.59,
-      "yhat_lower": 106.76,
-      "yhat_upper": 108.36
+      "yhat_lower": 106.75,
+      "yhat_upper": 108.41
     },
     {
       "fecha": "2026-12-26",
       "yhat": 107.54,
-      "yhat_lower": 106.76,
-      "yhat_upper": 108.42
+      "yhat_lower": 106.71,
+      "yhat_upper": 108.36
     },
     {
       "fecha": "2026-12-27",
       "yhat": 107.53,
-      "yhat_lower": 106.64,
-      "yhat_upper": 108.3
+      "yhat_lower": 106.71,
+      "yhat_upper": 108.49
     },
     {
       "fecha": "2026-12-28",
       "yhat": 107.55,
-      "yhat_lower": 106.67,
-      "yhat_upper": 108.39
+      "yhat_lower": 106.71,
+      "yhat_upper": 108.45
     },
     {
       "fecha": "2026-12-29",
       "yhat": 108.29,
-      "yhat_lower": 107.41,
-      "yhat_upper": 109.14
+      "yhat_lower": 107.34,
+      "yhat_upper": 109.16
     },
     {
       "fecha": "2026-12-30",
       "yhat": 108.31,
-      "yhat_lower": 107.4,
-      "yhat_upper": 109.21
+      "yhat_lower": 107.37,
+      "yhat_upper": 109.28
     }
   ],
   "estado": "ok"
