@@ -1,17 +1,17 @@
 {
-  "generado_utc": "2026-12-15T06:29:14+00:00",
+  "generado_utc": "2026-12-16T04:22:22+00:00",
   "dispersion": {
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "n_productos": 39,
-    "dispersion_media_pct": 9.2,
-    "dispersion_maxima_pct": 43.3,
+    "dispersion_media_pct": 9.0,
+    "dispersion_maxima_pct": 53.9,
     "top": [
       {
-        "producto": "Huevos Blancos 30 Un",
+        "producto": "Leche Uat Serenisima 3 - 1 Lt",
         "categoria": "lacteos",
-        "precio_min": 6490.0,
-        "precio_max": 9300.0,
-        "dispersion_pct": 43.3,
+        "precio_min": 1970.0,
+        "precio_max": 3031.0,
+        "dispersion_pct": 53.9,
         "mas_barata": "coto",
         "mas_cara": "jumbo"
       },
@@ -32,15 +32,6 @@
         "dispersion_pct": 34.4,
         "mas_barata": "jumbo",
         "mas_cara": "coto"
-      },
-      {
-        "producto": "Jabón de Tocador Original 90 Grs x 3 Un Dove",
-        "categoria": "limpieza",
-        "precio_min": 7655.0,
-        "precio_max": 9511.49,
-        "dispersion_pct": 24.3,
-        "mas_barata": "carrefour",
-        "mas_cara": "jumbo"
       },
       {
         "producto": "Rollo de Cocina Doble Hoja x 3 Un Elite",
@@ -140,10 +131,31 @@
         "dispersion_pct": 8.0,
         "mas_barata": "carrefour",
         "mas_cara": "jumbo"
+      },
+      {
+        "producto": "Mermelada Light Arcor Durazno 390gr",
+        "categoria": "almacen",
+        "precio_min": 3900.0,
+        "precio_max": 4200.0,
+        "dispersion_pct": 7.7,
+        "mas_barata": "carrefour",
+        "mas_cara": "jumbo"
       }
     ]
   },
   "eventos": [
+    {
+      "fecha": "2026-12-16",
+      "tipo": "outlier",
+      "producto": "Huevos Blancos 30 Un",
+      "detalle": "Variación 53.9%: 6490.0 → 9990.0"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tipo": "outlier",
+      "producto": "Queso Cremoso Fraccionado LA PAULINA Xkg",
+      "detalle": "Variación 56.5%: 8499.0 → 13299.0"
+    },
     {
       "fecha": "2026-12-02",
       "tipo": "outlier",
