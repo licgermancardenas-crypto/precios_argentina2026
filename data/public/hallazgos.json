@@ -1,9 +1,9 @@
 {
-  "generado_utc": "2026-12-17T15:50:27+00:00",
+  "generado_utc": "2026-12-18T15:49:14+00:00",
   "dispersion": {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "n_productos": 39,
-    "dispersion_media_pct": 9.9,
+    "dispersion_media_pct": 10.1,
     "dispersion_maxima_pct": 53.9,
     "top": [
       {
@@ -12,7 +12,7 @@
         "precio_min": 1970.0,
         "precio_max": 3031.0,
         "dispersion_pct": 53.9,
-        "mas_barata": "coto",
+        "mas_barata": "carrefour",
         "mas_cara": "jumbo"
       },
       {
