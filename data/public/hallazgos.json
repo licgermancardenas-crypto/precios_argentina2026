@@ -1,9 +1,9 @@
 {
-  "generado_utc": "2026-12-18T15:49:14+00:00",
+  "generado_utc": "2026-12-19T15:04:21+00:00",
   "dispersion": {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "n_productos": 39,
-    "dispersion_media_pct": 10.1,
+    "dispersion_media_pct": 9.4,
     "dispersion_maxima_pct": 53.9,
     "top": [
       {
@@ -12,26 +12,17 @@
         "precio_min": 1970.0,
         "precio_max": 3031.0,
         "dispersion_pct": 53.9,
-        "mas_barata": "carrefour",
-        "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Huevos Blancos 30 Un",
-        "categoria": "lacteos",
-        "precio_min": 6590.0,
-        "precio_max": 9300.0,
-        "dispersion_pct": 41.1,
-        "mas_barata": "carrefour",
+        "mas_barata": "coto",
         "mas_cara": "jumbo"
       },
       {
         "producto": "Lomo De Atún Libre De Gluten La Campagnola 300 Gr",
         "categoria": "almacen",
         "precio_min": 7300.0,
-        "precio_max": 10200.0,
-        "dispersion_pct": 39.7,
+        "precio_max": 10105.0,
+        "dispersion_pct": 38.4,
         "mas_barata": "jumbo",
-        "mas_cara": "carrefour"
+        "mas_cara": "coto"
       },
       {
         "producto": "Yerba Mate Ytacuá 1 Kg",
@@ -41,6 +32,15 @@
         "dispersion_pct": 34.4,
         "mas_barata": "jumbo",
         "mas_cara": "coto"
+      },
+      {
+        "producto": "Huevos Blancos 30 Un",
+        "categoria": "lacteos",
+        "precio_min": 6590.0,
+        "precio_max": 8500.0,
+        "dispersion_pct": 29.0,
+        "mas_barata": "carrefour",
+        "mas_cara": "jumbo"
       },
       {
         "producto": "Rollo de Cocina Doble Hoja x 3 Un Elite",
@@ -66,15 +66,6 @@
         "precio_min": 1029.0,
         "precio_max": 1200.0,
         "dispersion_pct": 16.6,
-        "mas_barata": "carrefour",
-        "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Polenta Presto Pronta 490gr",
-        "categoria": "almacen",
-        "precio_min": 1769.0,
-        "precio_max": 2050.0,
-        "dispersion_pct": 15.9,
         "mas_barata": "carrefour",
         "mas_cara": "jumbo"
       },
@@ -133,6 +124,15 @@
         "mas_cara": "jumbo"
       },
       {
+        "producto": "Polenta Presto Pronta 490gr",
+        "categoria": "almacen",
+        "precio_min": 1890.0,
+        "precio_max": 2050.0,
+        "dispersion_pct": 8.5,
+        "mas_barata": "dia",
+        "mas_cara": "jumbo"
+      },
+      {
         "producto": "Pan de Molde Blanco Familiar 400 Grs Bimbo",
         "categoria": "panificados",
         "precio_min": 6020.0,
@@ -144,6 +144,12 @@
     ]
   },
   "eventos": [
+    {
+      "fecha": "2026-12-19",
+      "tipo": "outlier",
+      "producto": "Leche Uat Serenisima 3 - 1 Lt",
+      "detalle": "Variación 53.8%: 1970.0 → 3030.0"
+    },
     {
       "fecha": "2026-12-16",
       "tipo": "outlier",
@@ -207,13 +213,13 @@
     {
       "fecha": "2026-08-27",
       "tipo": "outlier",
-      "producto": "Cerveza Quilmes Clasica 1lt Ret",
+      "producto": "cerveza QUILMES Clasica 1lt Ret - BOT-10",
       "detalle": "Variación 400.0%: 916.0 → 4580.0"
     },
     {
       "fecha": "2026-08-19",
       "tipo": "outlier",
-      "producto": "Cerveza Quilmes Clasica 1lt Ret",
+      "producto": "cerveza QUILMES Clasica 1lt Ret - BOT-10",
       "detalle": "Variación 80.0%: 4580.0 → 916.0"
     },
     {
