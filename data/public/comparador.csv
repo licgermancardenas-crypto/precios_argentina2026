@@ -1,6 +1,6 @@
 producto,categoria,ean,carrefour,coto,dia,jumbo,mas_barata,dif_pct_max
 aceite girasol natura botella 1 5 l,almacen,7790272001029,7469.0,7464.0,7460.0,7460.0,dia,0.1
-agua sin gas mineral villavicencio 2000c,bebidas,7799155000197,3199.0,3200.0,3400.0,3199.0,carrefour,6.3
+agua sin gas mineral villavicencio 2000c,bebidas,7799155000197,3199.0,3200.0,3400.0,3400.45,carrefour,6.3
 arroz blanco largo fino molinos ala 1kg,almacen,7791120100857,,2500.0,,2750.0,coto,10.0
 arveja secas remojadas la campagnola lat 300 grm,almacen,7793360982309,,94.9,,112.39,coto,18.4
 atun en aceite la campagnola en lata 300 g,almacen,7790580138769,10100.0,10105.0,,7300.0,jumbo,38.4
@@ -14,7 +14,7 @@ detergente magistral ultra limon botella 500ml,limpieza,7790990003039,5505.0,550
 dulce de leche la serenisima colonial 400 g,lacteos,7790742625205,4990.0,4990.0,4990.0,4992.0,carrefour,0.0
 fideos tallarin n 5 matarazzo 500g,almacen,7790070336316,2199.0,2200.0,2310.0,2350.0,carrefour,6.9
 galletitas oreo rellenas con crema sabor original 354 g,panificados,7622201735258,7136.92,7650.0,7650.0,7650.0,carrefour,7.2
-galletitas saladas sabor original traviata 96g,panificados,7790040143937,1029.0,1160.0,1064.0,1200.0,carrefour,16.6
+galletitas saladas sabor original traviata 96g,panificados,7790040143937,1029.0,1160.0,1160.0,1200.0,carrefour,16.6
 gaseosa coca cola sabor original 2 25 lt,bebidas,7790895000997,6350.0,6350.0,6350.0,6350.0,carrefour,0.0
 gaseosa lima limon sprite zero 2 25 lts,bebidas,7790895064166,6350.0,6350.0,6350.0,6350.0,carrefour,0.0
 harina trigo 000 morixe 1kg,almacen,7790199000013,1109.0,1110.0,,1000.0,jumbo,11.0
@@ -29,7 +29,7 @@ mayonesa liviana hellmanns dp 475 g,almacen,7794000007109,3089.0,3089.0,3197.0,3
 mermelada light de durazno arcor 390 grs,almacen,7790580132224,3900.0,3905.0,3900.0,4200.0,carrefour,7.7
 paleta cocida feteada paladini xkg,carnes,2003836100003,,19999.0,,,coto,0.0
 pan blanco bimbo 400g,panificados,7793890261233,6020.0,6021.99,,6500.0,carrefour,8.0
-papas fritas lays clasicas 330 g,almacen,7790310985588,10499.0,10500.0,,11500.0,carrefour,9.5
+papas fritas lays clasicas 330 g,almacen,7790310985588,10499.0,10500.0,,9800.0,jumbo,7.1
 papel higienico elite ultra suave doble hoja 30 m 4 un,limpieza,7790250026075,5500.0,5617.99,4851.0,5510.0,dia,15.8
 pasta dental colgate total whitening con fluor 90 grs,limpieza,7891024135020,7500.0,7495.99,7495.0,,dia,0.1
 picada especial x kg,carnes,2069607000002,12990.0,11299.0,,,coto,15.0
