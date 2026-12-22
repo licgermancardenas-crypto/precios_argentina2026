@@ -1,19 +1,37 @@
 {
-  "generado_utc": "2026-12-21T18:54:04+00:00",
+  "generado_utc": "2026-12-22T16:42:13+00:00",
   "dispersion": {
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "n_productos": 39,
-    "dispersion_media_pct": 9.4,
-    "dispersion_maxima_pct": 53.9,
+    "dispersion_media_pct": 11.7,
+    "dispersion_maxima_pct": 66.5,
     "top": [
+      {
+        "producto": "Galletitas Rellenas Con Crema Sabor Original 354 Gr X 3 Un Oreo",
+        "categoria": "panificados",
+        "precio_min": 4595.0,
+        "precio_max": 7650.0,
+        "dispersion_pct": 66.5,
+        "mas_barata": "dia",
+        "mas_cara": "coto"
+      },
       {
         "producto": "Leche Uat Serenisima 3 - 1 Lt",
         "categoria": "lacteos",
         "precio_min": 1970.0,
         "precio_max": 3031.0,
         "dispersion_pct": 53.9,
-        "mas_barata": "coto",
+        "mas_barata": "dia",
         "mas_cara": "jumbo"
+      },
+      {
+        "producto": "Huevos Blancos 30 Un",
+        "categoria": "lacteos",
+        "precio_min": 6590.0,
+        "precio_max": 9990.0,
+        "dispersion_pct": 51.6,
+        "mas_barata": "carrefour",
+        "mas_cara": "coto"
       },
       {
         "producto": "Lomo De Atún Libre De Gluten La Campagnola 300 Gr",
@@ -34,13 +52,13 @@
         "mas_cara": "coto"
       },
       {
-        "producto": "Huevos Blancos 30 Un",
-        "categoria": "lacteos",
-        "precio_min": 6590.0,
-        "precio_max": 8500.0,
-        "dispersion_pct": 29.0,
-        "mas_barata": "carrefour",
-        "mas_cara": "jumbo"
+        "producto": "Harina 000 Morixe 1 Kg",
+        "categoria": "almacen",
+        "precio_min": 1000.0,
+        "precio_max": 1210.0,
+        "dispersion_pct": 21.0,
+        "mas_barata": "jumbo",
+        "mas_cara": "coto"
       },
       {
         "producto": "Rollo de Cocina Doble Hoja x 3 Un Elite",
@@ -88,15 +106,6 @@
         "mas_cara": "jumbo"
       },
       {
-        "producto": "Harina 000 Morixe 1 Kg",
-        "categoria": "almacen",
-        "precio_min": 1000.0,
-        "precio_max": 1110.0,
-        "dispersion_pct": 11.0,
-        "mas_barata": "jumbo",
-        "mas_cara": "coto"
-      },
-      {
         "producto": "Arroz Largo Fino Molinos Ala 1 Kg",
         "categoria": "almacen",
         "precio_min": 2500.0,
@@ -131,19 +140,16 @@
         "dispersion_pct": 8.0,
         "mas_barata": "carrefour",
         "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Mermelada Light Arcor Durazno 390gr",
-        "categoria": "almacen",
-        "precio_min": 3900.0,
-        "precio_max": 4200.0,
-        "dispersion_pct": 7.7,
-        "mas_barata": "carrefour",
-        "mas_cara": "jumbo"
       }
     ]
   },
   "eventos": [
+    {
+      "fecha": "2026-12-22",
+      "tipo": "outlier",
+      "producto": "Leche Uat Serenisima 3 - 1 Lt",
+      "detalle": "Variación 53.8%: 1970.0 → 3030.0"
+    },
     {
       "fecha": "2026-12-19",
       "tipo": "outlier",
