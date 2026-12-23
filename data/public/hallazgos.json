@@ -1,38 +1,11 @@
 {
-  "generado_utc": "2026-12-22T16:42:13+00:00",
+  "generado_utc": "2026-12-23T16:32:56+00:00",
   "dispersion": {
-    "fecha": "2026-12-22",
+    "fecha": "2026-12-23",
     "n_productos": 39,
-    "dispersion_media_pct": 11.7,
-    "dispersion_maxima_pct": 66.5,
+    "dispersion_media_pct": 8.3,
+    "dispersion_maxima_pct": 38.4,
     "top": [
-      {
-        "producto": "Galletitas Rellenas Con Crema Sabor Original 354 Gr X 3 Un Oreo",
-        "categoria": "panificados",
-        "precio_min": 4595.0,
-        "precio_max": 7650.0,
-        "dispersion_pct": 66.5,
-        "mas_barata": "dia",
-        "mas_cara": "coto"
-      },
-      {
-        "producto": "Leche Uat Serenisima 3 - 1 Lt",
-        "categoria": "lacteos",
-        "precio_min": 1970.0,
-        "precio_max": 3031.0,
-        "dispersion_pct": 53.9,
-        "mas_barata": "dia",
-        "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Huevos Blancos 30 Un",
-        "categoria": "lacteos",
-        "precio_min": 6590.0,
-        "precio_max": 9990.0,
-        "dispersion_pct": 51.6,
-        "mas_barata": "carrefour",
-        "mas_cara": "coto"
-      },
       {
         "producto": "Lomo De Atún Libre De Gluten La Campagnola 300 Gr",
         "categoria": "almacen",
@@ -50,6 +23,15 @@
         "dispersion_pct": 34.4,
         "mas_barata": "jumbo",
         "mas_cara": "coto"
+      },
+      {
+        "producto": "Huevos Blancos 30 Un",
+        "categoria": "lacteos",
+        "precio_min": 6490.0,
+        "precio_max": 8500.0,
+        "dispersion_pct": 31.0,
+        "mas_barata": "coto",
+        "mas_cara": "jumbo"
       },
       {
         "producto": "Harina 000 Morixe 1 Kg",
@@ -115,6 +97,15 @@
         "mas_cara": "jumbo"
       },
       {
+        "producto": "Papas Fritas Clásicas 330 Grs Lay's",
+        "categoria": "almacen",
+        "precio_min": 10499.0,
+        "precio_max": 11500.0,
+        "dispersion_pct": 9.5,
+        "mas_barata": "carrefour",
+        "mas_cara": "jumbo"
+      },
+      {
         "producto": "Shampoo Ceramidas 190 Ml Sedal",
         "categoria": "limpieza",
         "precio_min": 4273.99,
@@ -140,10 +131,37 @@
         "dispersion_pct": 8.0,
         "mas_barata": "carrefour",
         "mas_cara": "jumbo"
+      },
+      {
+        "producto": "Mermelada Light Arcor Durazno 390gr",
+        "categoria": "almacen",
+        "precio_min": 3900.0,
+        "precio_max": 4200.0,
+        "dispersion_pct": 7.7,
+        "mas_barata": "carrefour",
+        "mas_cara": "jumbo"
       }
     ]
   },
   "eventos": [
+    {
+      "fecha": "2026-12-23",
+      "tipo": "outlier",
+      "producto": "Galletitas Rellenas Con Crema Sabor Original 354 Gr X 3 Un Oreo",
+      "detalle": "Variación 55.4%: 4595.0 → 7140.0"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tipo": "outlier",
+      "producto": "Cerveza Quilmes 710 Ml.",
+      "detalle": "Variación 59.0%: 2490.0 → 3960.0"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tipo": "outlier",
+      "producto": "Leche Uat Serenisima 3 - 1 Lt",
+      "detalle": "Variación 53.8%: 1970.0 → 3030.0"
+    },
     {
       "fecha": "2026-12-22",
       "tipo": "outlier",
