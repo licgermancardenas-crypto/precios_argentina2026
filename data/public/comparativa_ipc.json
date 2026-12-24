@@ -1,12 +1,12 @@
 {
-  "generado_utc": "2026-12-23T16:32:55+00:00",
+  "generado_utc": "2026-12-24T16:22:27+00:00",
   "nota": "El IPC oficial de INDEC se publica con ~6 semanas de rezago; la Canasta Atlas mide el mes en curso en tiempo real (nowcast).",
   "mes_en_curso": {
     "mes": "2026-12",
     "estado": "parcial",
-    "dias_observados": 20,
+    "dias_observados": 21,
     "desde": "2026-12-02",
-    "var_canasta_pct": -0.6
+    "var_canasta_pct": -0.54
   },
   "ipc_ultimo": {
     "mes": "2026-10",
