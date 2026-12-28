@@ -1,9 +1,9 @@
 {
-  "generado_utc": "2026-12-27T16:06:28+00:00",
+  "generado_utc": "2026-12-28T20:03:35+00:00",
   "dispersion": {
-    "fecha": "2026-12-27",
+    "fecha": "2026-12-28",
     "n_productos": 39,
-    "dispersion_media_pct": 8.2,
+    "dispersion_media_pct": 8.1,
     "dispersion_maxima_pct": 38.4,
     "top": [
       {
@@ -88,6 +88,15 @@
         "mas_cara": "jumbo"
       },
       {
+        "producto": "Mayonesa Liviana 475 Grs Hellmann's",
+        "categoria": "almacen",
+        "precio_min": 3084.0,
+        "precio_max": 3400.0,
+        "dispersion_pct": 10.2,
+        "mas_barata": "jumbo",
+        "mas_cara": "carrefour"
+      },
+      {
         "producto": "Arroz Largo Fino Molinos Ala 1 Kg",
         "categoria": "almacen",
         "precio_min": 2500.0,
@@ -131,19 +140,16 @@
         "dispersion_pct": 8.0,
         "mas_barata": "carrefour",
         "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Mermelada Light Arcor Durazno 390gr",
-        "categoria": "almacen",
-        "precio_min": 3900.0,
-        "precio_max": 4200.0,
-        "dispersion_pct": 7.7,
-        "mas_barata": "carrefour",
-        "mas_cara": "jumbo"
       }
     ]
   },
   "eventos": [
+    {
+      "fecha": "2026-12-28",
+      "tipo": "outlier",
+      "producto": "Picada Especial Ev Catter Meat 400 Gr.",
+      "detalle": "Variación 50.1%: 4990.0 → 7490.0"
+    },
     {
       "fecha": "2026-12-23",
       "tipo": "outlier",
