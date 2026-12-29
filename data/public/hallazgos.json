@@ -1,11 +1,20 @@
 {
-  "generado_utc": "2026-12-28T20:03:35+00:00",
+  "generado_utc": "2026-12-29T17:10:44+00:00",
   "dispersion": {
-    "fecha": "2026-12-28",
+    "fecha": "2026-12-29",
     "n_productos": 39,
-    "dispersion_media_pct": 8.1,
-    "dispersion_maxima_pct": 38.4,
+    "dispersion_media_pct": 9.1,
+    "dispersion_maxima_pct": 51.6,
     "top": [
+      {
+        "producto": "Huevos Blancos 30 Un",
+        "categoria": "lacteos",
+        "precio_min": 6590.0,
+        "precio_max": 9990.0,
+        "dispersion_pct": 51.6,
+        "mas_barata": "carrefour",
+        "mas_cara": "coto"
+      },
       {
         "producto": "Lomo De Atún Libre De Gluten La Campagnola 300 Gr",
         "categoria": "almacen",
@@ -23,15 +32,6 @@
         "dispersion_pct": 34.4,
         "mas_barata": "jumbo",
         "mas_cara": "coto"
-      },
-      {
-        "producto": "Huevos Blancos 30 Un",
-        "categoria": "lacteos",
-        "precio_min": 6490.0,
-        "precio_max": 8500.0,
-        "dispersion_pct": 31.0,
-        "mas_barata": "coto",
-        "mas_cara": "jumbo"
       },
       {
         "producto": "Harina 000 Morixe 1 Kg",
@@ -90,11 +90,20 @@
       {
         "producto": "Mayonesa Liviana 475 Grs Hellmann's",
         "categoria": "almacen",
-        "precio_min": 3084.0,
+        "precio_min": 3089.0,
         "precio_max": 3400.0,
-        "dispersion_pct": 10.2,
-        "mas_barata": "jumbo",
+        "dispersion_pct": 10.1,
+        "mas_barata": "dia",
         "mas_cara": "carrefour"
+      },
+      {
+        "producto": "Azúcar Molida 1 Kg Ledesma",
+        "categoria": "almacen",
+        "precio_min": 1600.0,
+        "precio_max": 1762.0,
+        "dispersion_pct": 10.1,
+        "mas_barata": "carrefour",
+        "mas_cara": "jumbo"
       },
       {
         "producto": "Arroz Largo Fino Molinos Ala 1 Kg",
@@ -103,6 +112,15 @@
         "precio_max": 2750.0,
         "dispersion_pct": 10.0,
         "mas_barata": "coto",
+        "mas_cara": "jumbo"
+      },
+      {
+        "producto": "Pan de Molde Blanco Familiar 400 Grs Bimbo",
+        "categoria": "panificados",
+        "precio_min": 6020.0,
+        "precio_max": 6600.0,
+        "dispersion_pct": 9.6,
+        "mas_barata": "carrefour",
         "mas_cara": "jumbo"
       },
       {
@@ -122,28 +140,16 @@
         "dispersion_pct": 8.8,
         "mas_barata": "coto",
         "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Polenta Presto Pronta 490gr",
-        "categoria": "almacen",
-        "precio_min": 1890.0,
-        "precio_max": 2050.0,
-        "dispersion_pct": 8.5,
-        "mas_barata": "dia",
-        "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Pan de Molde Blanco Familiar 400 Grs Bimbo",
-        "categoria": "panificados",
-        "precio_min": 6020.0,
-        "precio_max": 6500.0,
-        "dispersion_pct": 8.0,
-        "mas_barata": "carrefour",
-        "mas_cara": "jumbo"
       }
     ]
   },
   "eventos": [
+    {
+      "fecha": "2026-12-29",
+      "tipo": "outlier",
+      "producto": "Huevos Blancos 30 Un",
+      "detalle": "Variación 53.9%: 6490.0 → 9990.0"
+    },
     {
       "fecha": "2026-12-28",
       "tipo": "outlier",
