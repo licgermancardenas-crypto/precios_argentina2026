@@ -1,9 +1,9 @@
 {
-  "generado_utc": "2026-12-29T17:10:44+00:00",
+  "generado_utc": "2026-12-30T17:01:59+00:00",
   "dispersion": {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "n_productos": 39,
-    "dispersion_media_pct": 9.1,
+    "dispersion_media_pct": 8.7,
     "dispersion_maxima_pct": 51.6,
     "top": [
       {
@@ -88,15 +88,6 @@
         "mas_cara": "jumbo"
       },
       {
-        "producto": "Mayonesa Liviana 475 Grs Hellmann's",
-        "categoria": "almacen",
-        "precio_min": 3089.0,
-        "precio_max": 3400.0,
-        "dispersion_pct": 10.1,
-        "mas_barata": "dia",
-        "mas_cara": "carrefour"
-      },
-      {
         "producto": "Azúcar Molida 1 Kg Ledesma",
         "categoria": "almacen",
         "precio_min": 1600.0,
@@ -139,6 +130,15 @@
         "precio_max": 4650.0,
         "dispersion_pct": 8.8,
         "mas_barata": "coto",
+        "mas_cara": "jumbo"
+      },
+      {
+        "producto": "Polenta Presto Pronta 490gr",
+        "categoria": "almacen",
+        "precio_min": 1890.0,
+        "precio_max": 2050.0,
+        "dispersion_pct": 8.5,
+        "mas_barata": "dia",
         "mas_cara": "jumbo"
       }
     ]
