@@ -1,9 +1,9 @@
 {
-  "generado_utc": "2026-12-30T17:01:59+00:00",
+  "generado_utc": "2026-12-31T17:11:27+00:00",
   "dispersion": {
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "n_productos": 39,
-    "dispersion_media_pct": 8.7,
+    "dispersion_media_pct": 8.9,
     "dispersion_maxima_pct": 51.6,
     "top": [
       {
@@ -124,21 +124,21 @@
         "mas_cara": "jumbo"
       },
       {
+        "producto": "Sprite Zero Lima-limón 2,25 Lt",
+        "categoria": "bebidas",
+        "precio_min": 5800.0,
+        "precio_max": 6350.0,
+        "dispersion_pct": 9.5,
+        "mas_barata": "jumbo",
+        "mas_cara": "carrefour"
+      },
+      {
         "producto": "Shampoo Ceramidas 190 Ml Sedal",
         "categoria": "limpieza",
         "precio_min": 4273.99,
         "precio_max": 4650.0,
         "dispersion_pct": 8.8,
         "mas_barata": "coto",
-        "mas_cara": "jumbo"
-      },
-      {
-        "producto": "Polenta Presto Pronta 490gr",
-        "categoria": "almacen",
-        "precio_min": 1890.0,
-        "precio_max": 2050.0,
-        "dispersion_pct": 8.5,
-        "mas_barata": "dia",
         "mas_cara": "jumbo"
       }
     ]
